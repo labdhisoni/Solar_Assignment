@@ -1,6 +1,6 @@
 
 ````markdown
-# 🌐 Multi-Agent AI System — Dynamic Query Routing
+# 🌐 Solar MultiAgent  System — Query Routing
 
 An intelligent **multi-agent system** that dynamically routes user queries to the most relevant specialized agent.  
 This project combines **LLM-based reasoning** with **rule-based fallback logic** to deliver accurate and efficient information retrieval.
